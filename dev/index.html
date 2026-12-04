@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>shutit dev harness</title>
+    <style>
+      body { background: #0f0f0f; color: #eee; font: 14px system-ui; margin: 16px; }
+      .grid { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+      figure { margin: 0; position: relative; }
+      figcaption { font-size: 12px; color: #aaa; }
+      img { display: block; }
+    </style>
+  </head>
+  <body>
+    <p id="empty" hidden>No images in <code>samples/</code>. Put some there (see AGENTS.md), or use <a href="./scan.html">scan.html</a>.</p>
+    <h3>Should tape (open-*)</h3>
+    <div class="grid" id="open"></div>
+    <h3>Should not tape (control-*)</h3>
+    <div class="grid" id="control"></div>
+    <h3>Other</h3>
+    <div class="grid" id="other"></div>
+    <script type="module" src="./samples.ts"></script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

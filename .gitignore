@@ -1,0 +1,3 @@
+node_modules/
+# local test images (see AGENTS.md); left out to keep the repo small
+samples/

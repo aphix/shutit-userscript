@@ -1,0 +1,18 @@
+{
+  "name": "shutit-userscript",
+  "version": "0.1.0",
+  "description": "Duct-tapes open mouths on YouTube thumbnails (MediaPipe Face Landmarker userscript)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "scan:list": "node scripts/scan-list.mjs"
+  },
+  "devDependencies": {
+    "@mediapipe/tasks-vision": "^1.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
