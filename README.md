@@ -2,6 +2,8 @@
 
 Tampermonkey userscript that finds faces yelling at you from YouTube thumbnails (MediaPipe Face Landmarker) and covers their mouths with duct tape.
 
+![Three YouTube thumbnails before and after: the yelling and wailing mouths are covered with duct tape, the smiling and closed ones are left alone](docs/before-after.jpg)
+
 ## Install
 
 With Tampermonkey installed, open [`dist/shutit.user.js`](https://github.com/aphix/shutit-userscript/raw/main/dist/shutit.user.js) and confirm the install. The same file is attached to each [release](https://github.com/aphix/shutit-userscript/releases).
